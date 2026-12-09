@@ -18,7 +18,6 @@ Instrumento web único para la **etapa de identificación** de resultados de inv
 
 | Ruta | Contenido |
 |---|---|
-| `app/sistema_identificacion_v3.html` | La herramienta (un solo archivo HTML autocontenido, con logos embebidos). **Pendiente de cargar tal cual (ver abajo).** |
 | `docs/01-fuentes-y-analisis.md` | Material analizado y cómo se consolidó el instrumento |
 | `docs/02-funcionamiento-y-logica.md` | Arquitectura, modelo de datos, puntaje, elegibilidad y hoja de ruta |
 | `docs/03-manual-de-uso.md` | Manual paso a paso para usuarios |
