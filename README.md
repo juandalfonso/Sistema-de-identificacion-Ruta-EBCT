@@ -2,7 +2,7 @@
 
 Instrumento web único para la **etapa de identificación** de resultados de investigación en universidades. Integra y consolida los diagnósticos de la **Pontificia Universidad Javeriana**, **Universidad EAFIT** y **Universidad de los Andes** en un solo formulario interactivo que, al final, genera un **one-pager estratégico** y una **hoja de ruta**.
 
-> Versión documentada: **v3** (archivo `sistema_identificacion_v3.html`).
+> Versión documentada: **v3** (https://juandalfonso.github.io/Sistema-de-identificacion-Ruta-EBCT/)
 
 ## Qué hace
 
