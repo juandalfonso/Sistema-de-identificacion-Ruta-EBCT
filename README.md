@@ -24,23 +24,3 @@ Instrumento web único para la **etapa de identificación** de resultados de inv
 | `docs/03-manual-de-uso.md` | Manual paso a paso para usuarios |
 | `docs/04-banco-de-preguntas.md` | Listado completo de las 53 preguntas |
 
-## Cómo cargar el HTML sin modificarlo
-
-El HTML pesa ~290 KB porque incluye los logos institucionales en base64. Para conservarlo idéntico:
-
-1. En GitHub, abre la carpeta `app/` (o la raíz) → **Add file → Upload files**.
-2. Arrastra `sistema_identificacion_v3.html` y haz commit.
-
-## Publicar en la web (GitHub Pages)
-
-Con el HTML cargado: **Settings → Pages → Deploy from a branch → `main` / carpeta raíz** (o copia el archivo como `index.html`). También puede desplegarse en Vercel como sitio estático.
-
-## Uso rápido
-
-Abre el HTML en cualquier navegador moderno. No requiere instalación.
-
-## Estado y pendientes
-
-- La modalidad «Creación artística» (presente en la Matriz de evaluación fuente) **no está activa en v3**: solo están Innovación tecnológica e Innovación social.
-- Pendiente incorporar las preguntas del diagnóstico CRL de EAFIT y el instrumento de equipo de la etapa siguiente.
-- El semáforo es **indicativo**; los comentarios abiertos de la Matriz (rangos de equipo, madurez TRL/SRL/EMA) deben cerrarse antes de usarlo como puntaje oficial.
