@@ -32,6 +32,3 @@ Construir un «suprasistema» para la etapa de identificación que consolide los
 - Se retiraron las etiquetas de origen de cada pregunta.
 - Identidad visual: logos de Javeriana, EAFIT y Uniandes en encabezado y pie.
 
-## Limitaciones conocidas
-
-No se contó con los instrumentos originales por separado de EAFIT y Javeriana; la consolidación parte del borrador de 41 preguntas ya unificado más los formularios de Uniandes y la matriz.
